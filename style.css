@@ -1,0 +1,89 @@
+body{
+  margin:0;
+  overflow:hidden;
+  font-family: 'Arial';
+  background:black;
+  color:white;
+}
+
+/* الصفحات */
+.page{
+  position:absolute;
+  width:100%;
+  height:100vh;
+  top:0;
+  left:100%;
+  transition:1s;
+  background-size:cover;
+  background-position:center;
+}
+
+.page.active{
+  left:0;
+}
+
+/* خلفيات سينمائية */
+.page:nth-child(1){
+  background: radial-gradient(circle, rgba(20,0,40,0.8), black);
+}
+
+.page:nth-child(2){
+  background: radial-gradient(circle, rgba(0,20,50,0.8), black);
+}
+
+.page:nth-child(3){
+  background: radial-gradient(circle, rgba(30,0,30,0.8), black);
+}
+
+.page:nth-child(4){
+  background: radial-gradient(circle, rgba(10,10,10,0.9), black);
+}
+
+/* النص */
+.overlay{
+  position:absolute;
+  bottom:20%;
+  right:10%;
+  max-width:500px;
+}
+
+.text{
+  font-size:20px;
+  line-height:1.8;
+  opacity:0;
+  transform:translateY(30px);
+  animation:fadeUp 1.5s forwards;
+  text-shadow:0 0 10px rgba(255,255,255,0.2);
+}
+
+/* أنيميشن */
+@keyframes fadeUp{
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+/* الأزرار */
+.nav{
+  position:fixed;
+  bottom:20px;
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  padding:0 30px;
+}
+
+button{
+  background:transparent;
+  border:1px solid rgba(255,255,255,0.5);
+  color:white;
+  padding:6px 14px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:white;
+  color:black;
+}
